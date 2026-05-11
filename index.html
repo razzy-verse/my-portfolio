@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanyi Ranson | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION BAR — fixed at top, stays while you scroll -->
+  <header id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">Ranson<span>.Dev</span></a>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-btn" aria-label="Toggle theme">
+        <i class="fa-solid fa-moon" id="theme-icon"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION — first thing visitors see -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      
+      <!-- JavaScript will update this with your city name automatically -->
+      <h1 id="greeting">Hello! I'm a Web Developer</h1>
+      <p class="hero-sub">
+        Year 1 university student learning to build things on the web.<br />
+        Exploring HTML, CSS, JavaScript and beyond.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">A few things I built during my first year</p>
+
+      <div class="projects-grid" id="projects-grid">
+
+        <!-- CARD 1 -->
+        <div class="card" data-tags="html css">
+          <div class="card-img">
+            <i class="fa-solid fa-house"></i>
+            <!-- To use a real photo: delete the line above, uncomment below -->
+            <!-- <img src="images/project1.png" alt="Personal Homepage" /> -->
+          </div>
+          <div class="card-body">
+            <h3>Personal Homepage</h3>
+            <p>My very first webpage. A simple static site about myself built using basic HTML structure and CSS styling.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+            <a href="https://github.com/razzy-verse" target="_blank" class="card-link">
+              <i class="fa-brands fa-github"></i> View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card" data-tags="html css js">
+          <div class="card-img">
+            <i class="fa-solid fa-list-check"></i>
+            <!-- <img src="images/project2.png" alt="To-Do List App" /> -->
+          </div>
+          <div class="card-body">
+            <h3>To-Do List App</h3>
+            <p>A simple task manager where you can add, complete, and delete tasks. My first project using JavaScript.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JS</span>
+            </div>
+            <a href="https://github.com/razzy-verse" target="_blank" class="card-link">
+              <i class="fa-brands fa-github"></i> View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card" data-tags="html css js">
+          <div class="card-img">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <!-- <img src="images/project3.png" alt="Neighborhood Guide" /> -->
+          </div>
+          <div class="card-body">
+            <h3>Neighborhood Guide</h3>
+            <p>Uses the browser Geolocation API to detect your location and display a personalised local greeting on screen.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JS</span>
+            </div>
+            <a href="https://github.com/razzy-verse" target="_blank" class="card-link">
+              <i class="fa-brands fa-github"></i> View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="card" data-tags="cpp">
+          <div class="card-img">
+            <i class="fa-solid fa-calculator"></i>
+            <!-- <img src="images/project4.png" alt="CLI Calculator" /> -->
+          </div>
+          <div class="card-body">
+            <h3>CLI Calculator</h3>
+            <p>A command-line calculator written in C++ that handles addition, subtraction, multiplication and division with input validation.</p>
+            <div class="tags">
+              <span class="tag">C++</span>
+            </div>
+            <a href="https://github.com/razzy-verse" target="_blank" class="card-link">
+              <i class="fa-brands fa-github"></i> View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="card" data-tags="sql">
+          <div class="card-img">
+            <i class="fa-solid fa-database"></i>
+            <!-- <img src="images/project5.png" alt="Student Records DB" /> -->
+          </div>
+          <div class="card-body">
+            <h3>Student Records DB</h3>
+            <p>A basic SQL database project to store and query student names, grades, and courses. Created for a database assignment.</p>
+            <div class="tags">
+              <span class="tag">SQL</span>
+            </div>
+            <a href="https://github.com/razzy-verse" target="_blank" class="card-link">
+              <i class="fa-brands fa-github"></i> View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="card" data-tags="html css js">
+          <div class="card-img">
+            <i class="fa-solid fa-moon"></i>
+            <!-- <img src="images/project6.png" alt="This Portfolio" /> -->
+          </div>
+          <div class="card-body">
+            <h3>This Portfolio</h3>
+            <p>The site you're looking at right now! Built with pure HTML, CSS and JavaScript. Features dark/light mode and geolocation.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JS</span>
+            </div>
+            <a href="https://github.com/razzy-verse/my-portfolio" target="_blank" class="card-link">
+              <i class="fa-brands fa-github"></i> View on GitHub
+            </a>
+          </div>
+        </div>
+
+      </div><!-- end .projects-grid -->
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION — click a badge to filter the projects above -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-sub">Click any skill to filter the projects above</p>
+      <div class="skills-grid">
+        <button class="skill-badge active" data-filter="all">
+          <i class="fa-solid fa-layer-group"></i><span>All</span>
+        </button>
+        <button class="skill-badge" data-filter="html">
+          <i class="fa-brands fa-html5"></i><span>HTML / CSS</span>
+        </button>
+        <button class="skill-badge" data-filter="js">
+          <i class="fa-brands fa-js"></i><span>JavaScript</span>
+        </button>
+        <button class="skill-badge" data-filter="cpp">
+          <i class="fa-solid fa-code"></i><span>C++</span>
+        </button>
+        <button class="skill-badge" data-filter="sql">
+          <i class="fa-solid fa-database"></i><span>SQL</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-sub">Feel free to reach out — I'd love to connect.</p>
+      <div class="contact-wrapper">
+
+        <div class="contact-info">
+          <h3>Get in touch</h3>
+          <p>Whether it's about a project, an opportunity, or just saying hi — my inbox is open.</p>
+          <div class="contact-links">
+            <a href="https://github.com/razzy-verse" target="_blank">
+              <i class="fa-brands fa-github"></i> github.com/razzy-verse
+            </a>
+            <a href="https://www.linkedin.com/in/akama-ranson-21625640a" target="_blank">
+              <i class="fa-brands fa-linkedin"></i> Akama Ranson
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name..." required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Hi Ranson, I'd like to..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">
+            Send Message <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <p id="form-feedback" class="form-feedback"></p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-logo">Ranson<span>.Dev</span></p>
+      <div class="footer-socials">
+        <a href="https://github.com/razzy-verse" target="_blank" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/akama-ranson-21625640a" target="_blank" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Tanyi Ranson. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
